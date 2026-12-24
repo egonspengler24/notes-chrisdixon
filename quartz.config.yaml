@@ -213,6 +213,7 @@ plugins:
     options:
       limit: 5
       showTags: true
+      hideFolderPages: true
     layout:
       position: afterBody
       priority: 10

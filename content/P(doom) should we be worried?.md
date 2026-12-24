@@ -1,5 +1,6 @@
 ---
 title: "P(doom): should we be worried?"
+date: 2026-10-20
 draft: false
 tags:
   - ai
