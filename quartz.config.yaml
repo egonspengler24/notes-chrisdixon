@@ -73,6 +73,7 @@ plugins:
     layout:
       position: right
       priority: 30
+      condition: not-index
   - source: "@quartz-community/crawl-links"
     enabled: true
     options:
@@ -140,6 +141,7 @@ plugins:
     layout:
       position: right
       priority: 10
+      condition: not-index
   - source: "@quartz-community/search"
     enabled: true
     layout:
@@ -158,11 +160,13 @@ plugins:
     layout:
       position: beforeBody
       priority: 10
+      condition: not-index
   - source: "@quartz-community/content-meta"
     enabled: true
     layout:
       position: beforeBody
       priority: 20
+      condition: not-index
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:
@@ -203,16 +207,20 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        chrisdixon.net: https://chrisdixon.net
+        RSS feed: https://notes.chrisdixon.net/index.xml
+        GitHub: https://github.com/egonspengler24
     layout:
       position: footer
       priority: 50
   - source: "@quartz-community/recent-notes"
     enabled: true
     options:
-      limit: 5
+      title: Latest writing
+      limit: 6
       showTags: true
+      hideFolderPages: true
+      hideTagPages: true
     layout:
       position: afterBody
       priority: 10
