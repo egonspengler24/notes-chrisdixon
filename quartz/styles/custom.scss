@@ -1,3 +1,67 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// ---- Homepage: Recent notes as cards ----
+.recent-notes {
+  margin-top: 1.5rem;
+
+  & > h3 {
+    font-size: 1.4rem;
+    margin: 0 0 0.25rem 0;
+  }
+
+  & > ul.recent-ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+
+    & > li {
+      margin: 0;
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 10px;
+      background: var(--light);
+      transition:
+        border-color 0.15s ease,
+        transform 0.15s ease;
+
+      &:hover {
+        border-color: var(--secondary);
+        transform: translateY(-2px);
+      }
+
+      .section > .desc > h3 {
+        margin: 0;
+        font-size: 1.05rem;
+        line-height: 1.35;
+      }
+
+      .section > .meta {
+        margin: 0.4rem 0 0.6rem 0;
+        font-size: 0.85rem;
+      }
+    }
+  }
+
+  ul.tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0;
+    margin: 0;
+
+    & > li {
+      margin: 0;
+    }
+
+    a.tag-link {
+      font-size: 0.78rem;
+      padding: 0.1rem 0.55rem;
+      border-radius: 999px;
+      background-color: var(--highlight);
+    }
+  }
+}
