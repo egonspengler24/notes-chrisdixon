@@ -22,11 +22,12 @@ My posts are probably quite technology heavy, but I have lots of other random th
 
 ## Series: The Decomplexifier
 
-Building an AI tool that simplifies over-complicated processes, from first idea to live product, one week at a time.
+Building an AI tool that simplifies over-complicated processes, from first idea to live product, in five parts. The series is now complete.
 
 1. [[The Decomplexifier - Week 1 - Complexification, my nemesis|The idea: complexification]]
 2. [[The Decomplexifier - Week 2 - The Specification|The specification]]
 3. [[The Decomplexifier - Week 3 - The Initial Build|The initial build]]
 4. [[The Decomplexifier - Week 4 - Final Design & Testing|Final design and testing]]
+5. [[The Decomplexifier - Week 5 - The Final Product|The final product and some reflections]]
 
 **[Try the Decomplexifier →](https://egonspengler24.github.io/decomplexifier-web/)**
